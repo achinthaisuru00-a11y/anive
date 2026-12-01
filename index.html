@@ -81,6 +81,7 @@
             inset: -12%;
             transition: opacity 1.4s ease-in-out;
             animation: watercolorDrift 16s ease-in-out infinite alternate;
+            will-change: transform, opacity;
         }
 
         /* Stage 0 & 1: Lush Cotton-Candy Pastel Morning */
@@ -141,6 +142,7 @@
             opacity: 0.85;
             filter: drop-shadow(0 6px 14px rgba(209, 140, 190, 0.22));
             animation: cloudFloat linear infinite;
+            will-change: transform;
         }
 
         .cloud-1 { top: 5%; left: -130px; width: 155px; animation-duration: 34s; }
@@ -714,6 +716,7 @@
             opacity: 0.78;
             animation: spinSlow 12s linear infinite;
             z-index: 0;
+            will-change: transform;
         }
 
         @keyframes spinSlow {
@@ -848,8 +851,6 @@
 
         /* =====================================================================
            ULTRA-CUTE REDESIGNED OPENED LETTER BOX (#stationery-letter)
-           Warm strawberry-cream dot-grid + double eyelet lace + peeking cloud mascot
-           + diagonal washi tape + glowing Sinhala banner + anniversary stamp footer
            ===================================================================== */
         .stationery-outer-wrap {
             position: relative;
@@ -1369,7 +1370,7 @@
                         <input id="input-our-photo" type="file" accept="image/*" class="hidden">
                     </label>
 
-                    <!-- 2) Custom Blow Sound Effect Picker (Decoded into Web Audio Buffer for iOS Safari) -->
+                    <!-- 2) Custom Blow Sound Effect Picker -->
                     <label class="flex items-center justify-between gap-2 px-3.5 py-2 rounded-full bg-[#e8f8f2] hover:bg-[#d2f2e6] border-2 border-white shadow-sm cursor-pointer transition-colors">
                         <span id="label-blow-sound" class="text-xs font-bold text-[#4a3052] truncate">🌬️ blow-sound.mp3</span>
                         <span class="text-[11px] font-cute font-bold text-[#3f9d81] shrink-0">Choose</span>
@@ -1667,7 +1668,7 @@
                     </svg>
 
                     <div id="keepsake-note-text" class="keepsake-note-text">
-                        Oya mage lokema 🌸
+                        mage sosamala 🌸
                     </div>
 
                     <div class="mt-2.5 flex items-center justify-between px-2">
@@ -1701,7 +1702,6 @@
 
     <!-- =====================================================================
          9. STAGE 2 FINAL SHOWCASE — COMPACT WREATH CAMEO + ULTRA-CUTE LETTER
-         (Single Photo Only • "View Both Memories" Completely Removed)
          ===================================================================== -->
     <section id="final-showcase" class="screen-layer scrollable-layer px-4 pt-safe-hud pb-safe">
         <div class="w-full max-w-md mx-auto flex flex-col items-center gap-4 pb-10">
@@ -1831,7 +1831,6 @@
                     <!-- Peeking Blushing Pastel Cloud Mascot with Flower Crown, Pink Heart & 3D Ribbon Bow -->
                     <div class="letter-peeking-topper" aria-hidden="true">
                         <svg width="210" height="82" viewBox="0 0 210 82" fill="none">
-                            <!-- Left & Right Mini Sakura Blossoms flanking Cloud -->
                             <g transform="translate(36 52)">
                                 <circle cx="0" cy="-7" r="5" fill="#FFC4E1" stroke="#FFF" stroke-width="1.3"/>
                                 <circle cx="6.5" cy="-2" r="5" fill="#FFC4E1" stroke="#FFF" stroke-width="1.3"/>
@@ -1849,11 +1848,9 @@
                                 <circle cx="0" cy="0" r="3.6" fill="#FFE794"/>
                             </g>
 
-                            <!-- 3D Pastel Satin Ribbon Bow Tails behind Cloud -->
                             <path d="M84 56 C58 38, 42 48, 48 62 C54 74, 74 68, 86 59 Z" fill="#FF9EC7" stroke="#FFFFFF" stroke-width="2.4"/>
                             <path d="M126 56 C152 38, 168 48, 162 62 C156 74, 136 68, 124 59 Z" fill="#FF9EC7" stroke="#FFFFFF" stroke-width="2.4"/>
 
-                            <!-- Flower Crown atop Peeking Cloud -->
                             <g transform="translate(86 7)">
                                 <ellipse cx="0" cy="11" rx="4.5" ry="2.4" transform="rotate(-24 0 11)" fill="#A9F0D8"/>
                                 <ellipse cx="38" cy="11" rx="4.5" ry="2.4" transform="rotate(24 38 11)" fill="#A9F0D8"/>
@@ -1865,13 +1862,11 @@
                                 <circle cx="30" cy="9" r="2.1" fill="#FFFDF5"/>
                             </g>
 
-                            <!-- Fluffy Peeking Cloud Body -->
                             <path d="M68 62 H142 C152 62 158 55 158 46 C158 38 152 32 144 31 C141 20 131 14 119 14 C112 14 106 17 102 22 C98 18 92 16 86 16 C74 16 65 24 64 34 C56 36 51 42 51 49 C51 57 58 62 68 62 Z"
                                   fill="#FFFDFB" stroke="#FFFFFF" stroke-width="3.5"/>
                             <path d="M68 60 H142 C150 60 155 54 155 47 C155 40 150 34 142 33 C139 23 130 17 119 17 C112 17 106 20 102 24 C98 21 93 19 87 19 C76 19 67 26 66 36 C59 38 54 43 54 49 C54 55 60 60 68 60 Z"
                                   fill="#FFF6FB" stroke="#FFC0DE" stroke-width="1.8"/>
 
-                            <!-- Happy Sparkling Kawaii Eyes & Blushing Cheeks -->
                             <circle cx="89" cy="39" r="3.6" fill="#5A2D4C"/>
                             <circle cx="87.8" cy="37.7" r="1.3" fill="#FFFFFF"/>
                             <circle cx="121" cy="39" r="3.6" fill="#5A2D4C"/>
@@ -1880,7 +1875,6 @@
                             <ellipse cx="132" cy="44" rx="6" ry="3.3" fill="#FF9EC7" opacity="0.72"/>
                             <path d="M100 42 Q102.5 46 105 43 Q107.5 46 110 42" stroke="#6E395C" stroke-width="2" stroke-linecap="round" fill="none"/>
 
-                            <!-- Cute Paws Holding a Glossy Pink Heart over the Top Edge -->
                             <circle cx="91" cy="60" r="6.5" fill="#FFFDFB" stroke="#FFC4E1" stroke-width="1.8"/>
                             <circle cx="119" cy="60" r="6.5" fill="#FFFDFB" stroke="#FFC4E1" stroke-width="1.8"/>
                             <path d="M105 71 C105 71 93 63 93 55.8 C93 52 96 49.5 99.5 49.5 C101.8 49.5 103.8 50.9 105 52.8 C106.2 50.9 108.2 49.5 110.5 49.5 C114 49.5 117 52 117 55.8 C117 63 105 71 105 71 Z"
@@ -1894,11 +1888,9 @@
                     <div class="letter-washi letter-washi-right" aria-hidden="true"></div>
 
                     <article id="stationery-letter" class="stationery-sheet">
-                        <!-- Double Scalloped Eyelet Lace Outer Trim & Stitched Dashed Inner Border -->
                         <div class="stationery-lace-border" aria-hidden="true"></div>
                         <div class="stationery-inner-stitch" aria-hidden="true"></div>
 
-                        <!-- Subtle Faint Pastel Cherry Blossom & Heart Background Watermarks -->
                         <div class="stationery-watermark-layer" aria-hidden="true">
                             <svg class="absolute -top-2 -left-2 w-24 h-24 opacity-[0.14]" viewBox="0 0 80 80" fill="none">
                                 <circle cx="40" cy="20" r="14" fill="#FF9EC7"/>
@@ -1921,7 +1913,6 @@
                             </svg>
                         </div>
 
-                        <!-- Cute Inner Corner Flower & Heart Doodles -->
                         <svg class="absolute top-4 left-4 w-7 h-7 opacity-85 pointer-events-none z-10" viewBox="0 0 32 32" fill="none">
                             <circle cx="16" cy="9" r="4.5" fill="#FFC4E1"/>
                             <circle cx="23" cy="14" r="4.5" fill="#FFC4E1"/>
@@ -1936,21 +1927,18 @@
 
                         <!-- Foreground Letter Content -->
                         <div class="relative z-10">
-                            <!-- Dainty Pastel Pill Header Tag -->
                             <div class="flex justify-center mb-2">
                                 <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-gradient-to-r from-[#ffe6f3] via-[#fff5d6] to-[#efe3ff] border border-white shadow-sm text-[10.5px] font-cute font-bold text-[#7c4068] tracking-wide">
                                     🎀 Dec 4 • 1st Anniversary Letter 🎀
                                 </span>
                             </div>
 
-                            <!-- Title with Pastel Buttercream-Pink Brush Highlighter -->
                             <div class="text-center">
                                 <h3 id="letter-title-el" class="font-script text-[28px] sm:text-[31px] text-[#5a2d4c] pastel-highlight">
                                     My Dearest Love,
                                 </h3>
                             </div>
 
-                            <!-- Dainty Floral Sparkle Divider -->
                             <div class="flex items-center justify-center gap-2 text-[12px] text-[#d67bb2] font-bold my-2 select-none" aria-hidden="true">
                                 <span>🌸</span>
                                 <span class="w-8 border-t-2 border-dotted border-[#f4a4cc]"></span>
@@ -1961,10 +1949,9 @@
                                 <span>🌸</span>
                             </div>
 
-                            <!-- SPECIAL CUTE CLOUD-CALLOUT PILL FOR SINHALA CELEBRATION OPENING -->
                             <div class="sinhala-celebration-pill">
                                 <span class="shrink-0">💕</span>
-                                <span id="letter-highlight-el">අදට අපි හම්බවෙලා හරියටම අවුරුද්දක්! 🌸✨</span>
+                                <span id="letter-highlight-el">LOVE YOU🌸✨</span>
                                 <span class="shrink-0">💕</span>
                             </div>
 
@@ -1981,9 +1968,7 @@
                                     </span>
                                 </div>
 
-                                <!-- Tiny Pastel Bouquet + Scalloped Anniversary Postage Stamp -->
                                 <div class="flex items-center gap-1.5 shrink-0">
-                                    <!-- Mini Flower Bouquet SVG -->
                                     <svg class="w-10 h-11 shrink-0" viewBox="0 0 42 46" fill="none" aria-hidden="true">
                                         <path d="M13 24 L21 42 L29 24 Z" fill="#FFE794" stroke="#FFFFFF" stroke-width="1.6"/>
                                         <path d="M15 28 L27 28" stroke="#FF9EC7" stroke-width="2.5" stroke-linecap="round"/>
@@ -1997,7 +1982,6 @@
                                         <ellipse cx="33" cy="21" rx="4.2" ry="2.2" transform="rotate(28 33 21)" fill="#A9F0D8"/>
                                     </svg>
 
-                                    <!-- Scalloped Pastel Anniversary Postage Stamp -->
                                     <div class="anniversary-postage-stamp">
                                         <div class="anniversary-postage-inner">
                                             <div class="font-cute text-[9.5px] font-bold tracking-wider text-[#b54787] leading-tight">DEC 04</div>
@@ -2062,7 +2046,6 @@
             photoCaption: "With My Little Cutie",
             locketCaption: "My Favorite Person 💕",
 
-            // 4 sweet love notes displayed inside the Blooming Love Charms Garland
             floatingWishes: [
                 "mage sosamala 🌸",
                 "365 days of your cute smile ✨",
@@ -2082,7 +2065,6 @@
 
         /* =====================================================================
            PASTEL STORYBOOK ILLUSTRATED FALLBACK ARTWORK (UTF-8 SVG Data URI)
-           Used automatically ONLY if our-photo.jpg is not uploaded yet.
            ===================================================================== */
         function toSvgUri(svg) {
             return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg.trim());
@@ -2138,7 +2120,8 @@
            APPLICATION STATE
            ===================================================================== */
         const STATE = {
-            stage: "start", // "start" | "stage1-blow" | "stage1-reveal" | "stage2-blow" | "final"
+            stage: "start",
+            isOpening: false,
             progress: 0,
             windStrength: 0,
             micWind: 0,
@@ -2152,7 +2135,7 @@
             calibrationFrames: 0,
             ourPhotoSrc: CONFIG.photoUrl,
             localSongUrl: null,
-            pendingBlowBufferRaw: null, // Local file ArrayBuffer picked before AudioContext starts
+            pendingBlowBufferRaw: null,
             envelopeOpened: false,
             bloomedBuds: 0,
             activeCharmIdx: 0,
@@ -2202,7 +2185,7 @@
         const keepsakeDots = Array.from(document.querySelectorAll("#keepsake-dots .keepsake-dot"));
 
         /* =====================================================================
-           KAWAII CLOUD TOAST HELPER (Zero alert() anywhere)
+           KAWAII CLOUD TOAST HELPER
            ===================================================================== */
         let toastTimer = null;
         function showToast(text, icon = "🌸", duration = 3300) {
@@ -2224,6 +2207,7 @@
             document.getElementById("final-couple-heading").textContent = CONFIG.coupleHeading;
             document.getElementById("letter-title-el").textContent = CONFIG.letterTitle;
             document.getElementById("letter-highlight-el").textContent = CONFIG.letterHighlightLine;
+
             const letterBodyEl = document.getElementById("letter-body-el");
             letterBodyEl.textContent = "";
             CONFIG.letterBody.trim().split(/\n\s*\n/).forEach((para) => {
@@ -2234,8 +2218,8 @@
                 p.textContent = trimmed;
                 letterBodyEl.appendChild(p);
             });
-            document.getElementById("letter-signoff-el").textContent = CONFIG.letterSignOff;
 
+            document.getElementById("letter-signoff-el").textContent = CONFIG.letterSignOff;
             keepsakeNoteText.textContent = CONFIG.floatingWishes[0] || "";
         }
 
@@ -2270,7 +2254,7 @@
         }
 
         /* =====================================================================
-           START SCREEN PREVIEW DRAWER (Photo + blow-sound.mp3 + song.mp3)
+           START SCREEN PREVIEW DRAWER
            ===================================================================== */
         document.getElementById("toggle-preview-drawer").addEventListener("click", () => {
             const drawer = document.getElementById("preview-photo-drawer");
@@ -2294,7 +2278,6 @@
                 const rawBuf = await file.arrayBuffer();
                 STATE.pendingBlowBufferRaw = rawBuf;
                 document.getElementById("label-blow-sound").textContent = "✅ " + file.name;
-                // If AudioContext already exists, decode immediately!
                 if (audioCtx) {
                     await decodeAndAttachCustomBlowBuffer(rawBuf.slice(0));
                 }
@@ -2342,7 +2325,7 @@
 
             if (fromUserTap) {
                 if (audioCtx) {
-                    if (audioCtx.state === "suspended") audioCtx.resume();
+                    if (audioCtx.state !== "running") audioCtx.resume().catch(() => {});
                     playCelestaNote(CHARM_CHIME_NOTES[safeIdx % CHARM_CHIME_NOTES.length], audioCtx.currentTime, 1.3, 0.34);
                 }
                 const bx = tapClientPos ? tapClientPos.x : STATE.width * 0.5;
@@ -2424,110 +2407,45 @@
         });
 
         /* =====================================================================
-           iPHONE 17 SAFARI WEB AUDIO API ENGINE:
-           - Custom `blow-sound.mp3` & `reveal-sound.mp3` loaded via fetch() +
-             audioCtx.decodeAudioData() into AudioBuffer -> GainNode (so volume
-             fading works smoothly on iOS Safari where HTMLAudioElement.volume is read-only!)
-           - Upgraded built-in "Magical Pastel Breeze + Fluttering Wind-Chime" fallback
-           - Microphone FFT Blow Detection + Soothing Polyphonic Pastel Music Box
+           iPHONE SAFARI WEB AUDIO API + MIC ENGINE (FIXED & OPTIMIZED)
            ===================================================================== */
         let audioCtx = null;
         let analyser = null;
         let freqData = null;
         let micStream = null;
         let micSourceNode = null;
+        let micSilentSink = null;
         let musicBoxTimer = null;
 
-        // Master Gain Booster -> Dynamics Compressor Limiter -> destination
-        // (ALL Web Audio sounds route through masterGain for max iPhone loudness)
         let masterGain = null;
         let masterLimiter = null;
 
-        // Background song decoded into a looping AudioBufferSourceNode (Web Audio)
         let bgSongSource = null;
         let bgSongGain = null;
         let bgSongBuffer = null;
         let bgSongBufferUrl = null;
         let usingBufferSong = false;
-        const BG_SONG_GAIN = 1.35;
+        const BG_SONG_GAIN_FULL = 1.35;
+        const BG_SONG_GAIN_BLOW = 0.72;
 
-        // Built-in Magical Pastel Breeze nodes
         let builtInWindGain = null;
         let builtInWindFilter = null;
 
-        // Custom blow-sound.mp3 Web Audio Buffer nodes (works on BOTH Stage 1 & Stage 2!)
         let customBlowSource = null;
         let customBlowGain = null;
         let hasCustomBlowAudio = false;
 
-        // Optional reveal-sound.mp3 Web Audio Buffer
         let revealAudioBuffer = null;
 
-        async function initAudioAndMic() {
-            try {
-                const AudioContextClass = window.AudioContext || window.webkitAudioContext;
-                if (!audioCtx && AudioContextClass) {
-                    audioCtx = new AudioContextClass();
-                }
-                // iOS Safari: force full-volume "playback" routing + unlock on first user gesture
-                // iOS Safari: allow BOTH microphone + loud speaker playback during blowing stages
-                setAudioSessionPlayAndRecord();
-                setupMasterOutput();
-                unlockIOSAudio();
-                if (audioCtx && audioCtx.state === "suspended") {
-                    await audioCtx.resume();
-                }
-                setupBuiltInPastelBreeze();
-                loadCustomSoundEffects(); // Async fetch/decode blow-sound.mp3 & reveal-sound.mp3
-                startBackgroundMusic();    // Async fetch/decode song.mp3 (not awaited)
-            } catch (err) {
-                console.warn("Audio setup note:", err);
-            }
-
-            if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
-                try {
-                    micStream = await navigator.mediaDevices.getUserMedia({
-                        audio: {
-                            echoCancellation: false,
-                            noiseSuppression: false,
-                            autoGainControl: false
-                        }
-                    });
-                    if (audioCtx) {
-                        micSourceNode = audioCtx.createMediaStreamSource(micStream);
-                        analyser = audioCtx.createAnalyser();
-                        analyser.fftSize = 512;
-                        analyser.smoothingTimeConstant = 0.72;
-                        micSourceNode.connect(analyser);
-                        freqData = new Uint8Array(analyser.frequencyBinCount);
-                        STATE.micActive = true;
-                        STATE.calibrationFrames = 0;
-                        STATE.ambientFloor = 14;
-                        micStatusDot.className = "w-2.5 h-2.5 rounded-full bg-emerald-400 shadow-[0_0_8px_rgba(52,211,153,0.9)] animate-pulse";
-                        windStatusText.textContent = "Blow gently into your phone 🌬️";
-                    }
-                } catch (micErr) {
-                    STATE.micActive = false;
-                    micStatusDot.className = "w-2.5 h-2.5 rounded-full bg-pink-400";
-                    windStatusText.textContent = "Hold the cloud button or swipe ✨";
-                    showToast("No mic? Hold the cloud button or swipe petals! 🌬️", "☁️", 4000);
-                }
-            } else {
-                STATE.micActive = false;
-                windStatusText.textContent = "Hold the cloud button or swipe ✨";
-            }
-
-            // iOS mic permission popup suspends the AudioContext — resume immediately
-            // whether getUserMedia resolved, failed, or was unavailable.
-            try {
-                if (audioCtx && audioCtx.state !== "running") await audioCtx.resume();
-            } catch (_) {}
-        }
-
-        /* ---------- iOS / MASTER OUTPUT HELPERS ---------- */
         function setAudioSessionPlayAndRecord() {
             try {
                 if (navigator.audioSession) navigator.audioSession.type = "play-and-record";
+            } catch (_) {}
+        }
+
+        function setAudioSessionPlayback() {
+            try {
+                if (navigator.audioSession) navigator.audioSession.type = "playback";
             } catch (_) {}
         }
 
@@ -2547,7 +2465,6 @@
             masterLimiter.connect(audioCtx.destination);
         }
 
-        // Plays a 1-sample silent buffer inside the first user gesture to unlock iOS Safari audio
         function unlockIOSAudio() {
             if (!audioCtx) return;
             try {
@@ -2559,32 +2476,119 @@
             } catch (_) {}
         }
 
-        // Stops the mic so iPhone leaves voice/earpiece routing and uses the full loud speaker
+        function setSongVolumeLevel(level) {
+            if (usingBufferSong && bgSongGain && audioCtx && STATE.musicPlaying) {
+                bgSongGain.gain.setTargetAtTime(level, audioCtx.currentTime, 0.25);
+            }
+        }
+
         function releaseMicForMaxSpeaker() {
             try {
                 if (micSourceNode) {
                     try { micSourceNode.disconnect(); } catch (_) {}
                     micSourceNode = null;
                 }
+                if (analyser) {
+                    try { analyser.disconnect(); } catch (_) {}
+                    analyser = null;
+                }
+                if (micSilentSink) {
+                    try { micSilentSink.disconnect(); } catch (_) {}
+                    micSilentSink = null;
+                }
                 if (micStream) {
                     micStream.getTracks().forEach((t) => { try { t.stop(); } catch (_) {} });
                     micStream = null;
                 }
             } catch (_) {}
-            analyser = null;
             freqData = null;
             STATE.micActive = false;
             STATE.micWind = 0;
+            micStatusDot.className = "w-2.5 h-2.5 rounded-full bg-pink-400";
             setAudioSessionPlayback();
+            setSongVolumeLevel(BG_SONG_GAIN_FULL);
             if (audioCtx && audioCtx.state !== "running") {
                 audioCtx.resume().catch(() => {});
             }
         }
 
-        /**
-         * Decodes an ArrayBuffer into a seamlessly looping AudioBufferSourceNode
-         * connected to a dedicated GainNode for butter-smooth iOS Safari volume fading.
-         */
+        async function initAudioAndMic() {
+            // 1. Create & unlock Web Audio synchronously inside user tap gesture
+            try {
+                const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+                if (!audioCtx && AudioContextClass) {
+                    audioCtx = new AudioContextClass();
+                }
+                setAudioSessionPlayAndRecord();
+                setupMasterOutput();
+                unlockIOSAudio();
+                setupBuiltInPastelBreeze();
+
+                if (audioCtx && audioCtx.state !== "running") {
+                    audioCtx.resume().catch(() => {});
+                }
+            } catch (err) {
+                console.warn("Audio setup note:", err);
+            }
+
+            // 2. Request Microphone (keep Safari Analyser alive via silent 0-gain sink)
+            if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+                try {
+                    micStream = await navigator.mediaDevices.getUserMedia({
+                        audio: {
+                            echoCancellation: false,
+                            noiseSuppression: false,
+                            autoGainControl: false
+                        }
+                    });
+                    if (audioCtx) {
+                        if (audioCtx.state !== "running") {
+                            await audioCtx.resume();
+                        }
+                        micSourceNode = audioCtx.createMediaStreamSource(micStream);
+                        analyser = audioCtx.createAnalyser();
+                        analyser.fftSize = 512;
+                        analyser.smoothingTimeConstant = 0.7;
+
+                        // Required on iOS Safari so AnalyserNode keeps processing mic frames
+                        micSilentSink = audioCtx.createGain();
+                        micSilentSink.gain.value = 0;
+
+                        micSourceNode.connect(analyser);
+                        analyser.connect(micSilentSink);
+                        micSilentSink.connect(audioCtx.destination);
+
+                        freqData = new Uint8Array(analyser.frequencyBinCount);
+                        STATE.micActive = true;
+                        STATE.calibrationFrames = 0;
+                        STATE.ambientFloor = 12;
+                        micStatusDot.className = "w-2.5 h-2.5 rounded-full bg-emerald-400 shadow-[0_0_8px_rgba(52,211,153,0.9)] animate-pulse";
+                        windStatusText.textContent = "Blow gently into your phone 🌬️";
+                    }
+                } catch (micErr) {
+                    STATE.micActive = false;
+                    setAudioSessionPlayback();
+                    micStatusDot.className = "w-2.5 h-2.5 rounded-full bg-pink-400";
+                    windStatusText.textContent = "Hold the cloud button or swipe ✨";
+                    showToast("No mic? Hold the cloud button or swipe petals! 🌬️", "☁️", 4000);
+                }
+            } else {
+                STATE.micActive = false;
+                setAudioSessionPlayback();
+                windStatusText.textContent = "Hold the cloud button or swipe ✨";
+            }
+
+            // 3. Re-resume AudioContext after iOS mic permission prompt closes, then load SFX & song
+            try {
+                if (audioCtx && audioCtx.state !== "running") {
+                    await audioCtx.resume();
+                }
+            } catch (_) {}
+
+            loadCustomSoundEffects();
+            startBackgroundMusic();
+        }
+
         async function decodeAndAttachCustomBlowBuffer(arrayBuffer) {
             if (!audioCtx || !arrayBuffer) return false;
             try {
@@ -2614,14 +2618,9 @@
             }
         }
 
-        /**
-         * Loads blow-sound.mp3 (or locally previewed file) and optional reveal-sound.mp3
-         * cleanly via fetch() + decodeAudioData() for iPhone Safari compatibility.
-         */
         async function loadCustomSoundEffects() {
             if (!audioCtx) return;
 
-            // 1. Blow Sound Effect (local preview takes priority over CONFIG.blowSoundUrl)
             if (STATE.pendingBlowBufferRaw) {
                 await decodeAndAttachCustomBlowBuffer(STATE.pendingBlowBufferRaw.slice(0));
             } else if (CONFIG.blowSoundUrl && !hasCustomBlowAudio) {
@@ -2631,12 +2630,9 @@
                         const arr = await res.arrayBuffer();
                         await decodeAndAttachCustomBlowBuffer(arr);
                     }
-                } catch (_) {
-                    // Gracefully use built-in Magical Pastel Breeze + Wind-Chime fallback
-                }
+                } catch (_) {}
             }
 
-            // 2. Optional Reveal Sound Effect
             if (CONFIG.revealSoundUrl && !revealAudioBuffer) {
                 try {
                     const res = await fetch(CONFIG.revealSoundUrl);
@@ -2644,16 +2640,10 @@
                         const arr = await res.arrayBuffer();
                         revealAudioBuffer = await audioCtx.decodeAudioData(arr);
                     }
-                } catch (_) {
-                    // Gracefully use built-in Celesta Reveal Arpeggio fallback
-                }
+                } catch (_) {}
             }
         }
 
-        /**
-         * Upgraded Built-in Web Audio "Magical Pastel Breeze" (Pink-filtered velvet noise)
-         * Automatically used whenever custom blow-sound.mp3 is absent.
-         */
         function setupBuiltInPastelBreeze() {
             if (!audioCtx || builtInWindGain) return;
             const bufferSize = audioCtx.sampleRate * 2;
@@ -2685,7 +2675,6 @@
             src.start(0);
         }
 
-        // Delicate high pentatonic petal-flutter chime when petals detach (built-in SFX upgrade)
         const PETAL_CHIME_SCALE = [1046.5, 1174.66, 1318.51, 1567.98, 1760.0, 2093.0];
         function playPetalFlutterChime() {
             if (!audioCtx || audioCtx.state !== "running" || hasCustomBlowAudio) return;
@@ -2705,30 +2694,30 @@
             analyser.getByteFrequencyData(freqData);
 
             let lowMid = 0;
-            for (let i = 2; i < 30; i++) lowMid += freqData[i];
-            lowMid /= 28;
+            for (let i = 1; i < 28; i++) lowMid += freqData[i];
+            lowMid /= 27;
 
             let upperMid = 0;
-            for (let i = 30; i < 62; i++) upperMid += freqData[i];
+            for (let i = 28; i < 60; i++) upperMid += freqData[i];
             upperMid /= 32;
 
-            const energy = lowMid * 0.74 + upperMid * 0.26;
+            const energy = lowMid * 0.75 + upperMid * 0.25;
 
-            if (STATE.calibrationFrames < 32) {
+            if (STATE.calibrationFrames < 28) {
                 STATE.calibrationFrames++;
-                STATE.ambientFloor = STATE.ambientFloor * 0.85 + energy * 0.15;
+                STATE.ambientFloor = Math.min(38, STATE.ambientFloor * 0.85 + energy * 0.15);
                 STATE.micWind = 0;
                 return;
             } else if (energy < STATE.ambientFloor + 6) {
-                STATE.ambientFloor = STATE.ambientFloor * 0.992 + energy * 0.008;
+                STATE.ambientFloor = Math.min(38, STATE.ambientFloor * 0.992 + energy * 0.008);
             }
 
-            const threshold = Math.max(21, STATE.ambientFloor + 15);
-            const raw = Math.max(0, (energy - threshold) / 64);
+            const threshold = Math.max(15, STATE.ambientFloor + 11);
+            const raw = Math.max(0, (energy - threshold) / 50);
             STATE.micWind = Math.min(1, raw);
         }
 
-        function playCelestaNote(freq, startTime, duration = 2.0, volume = 0.055) {
+        function playCelestaNote(freq, startTime, duration = 2.0, volume = 0.28) {
             if (!audioCtx) return;
             const osc1 = audioCtx.createOscillator();
             const osc2 = audioCtx.createOscillator();
@@ -2790,7 +2779,6 @@
             });
         }
 
-        // Soothing Polyphonic Pastel Music Box (F Major Dreamy Waltz)
         const MUSIC_BOX_SCORE = [
             { m: 698.46, h: 349.23 },
             { m: 880.00, h: null },
@@ -2837,11 +2825,6 @@
             }
         }
 
-        /**
-         * Decodes song.mp3 (or the locally previewed song) via fetch() + decodeAudioData()
-         * into a looping AudioBufferSourceNode -> GainNode(1.35) -> master booster.
-         * Falls back to the <audio> element (volume 1.0), then the built-in music box.
-         */
         async function startBackgroundMusic() {
             const chosenSong = STATE.localSongUrl || CONFIG.songUrl;
             if (!chosenSong) {
@@ -2866,7 +2849,8 @@
                         bgSongGain = audioCtx.createGain();
                         bgSongGain.connect(masterGain);
                     }
-                    bgSongGain.gain.value = BG_SONG_GAIN;
+                    const initialGain = STATE.micActive ? BG_SONG_GAIN_BLOW : BG_SONG_GAIN_FULL;
+                    bgSongGain.gain.setValueAtTime(initialGain, audioCtx.currentTime);
 
                     bgSongSource = audioCtx.createBufferSource();
                     bgSongSource.buffer = bgSongBuffer;
@@ -2886,7 +2870,6 @@
                 }
             }
 
-            // Fallback: HTMLAudioElement at full volume, then built-in music box
             try {
                 bgMusicEl.src = chosenSong;
                 bgMusicEl.volume = 1.0;
@@ -2911,11 +2894,10 @@
         }
 
         musicToggleBtn.addEventListener("click", () => {
-            if (audioCtx && audioCtx.state === "suspended") audioCtx.resume();
+            if (audioCtx && audioCtx.state !== "running") audioCtx.resume().catch(() => {});
             if (STATE.musicPlaying) {
                 STATE.musicPlaying = false;
                 if (usingBufferSong && bgSongGain && audioCtx) {
-                    // Smooth fade-out (source keeps looping silently so unmute is instant)
                     bgSongGain.gain.cancelScheduledValues(audioCtx.currentTime);
                     bgSongGain.gain.setTargetAtTime(0, audioCtx.currentTime, 0.08);
                 } else if (STATE.usingMp3) {
@@ -2924,9 +2906,12 @@
                     stopMusicBox();
                 }
             } else {
+                const targetGain = (STATE.micActive && (STATE.stage === "stage1-blow" || STATE.stage === "stage2-blow"))
+                    ? BG_SONG_GAIN_BLOW
+                    : BG_SONG_GAIN_FULL;
                 if (usingBufferSong && bgSongGain && audioCtx) {
                     bgSongGain.gain.cancelScheduledValues(audioCtx.currentTime);
-                    bgSongGain.gain.setTargetAtTime(BG_SONG_GAIN, audioCtx.currentTime, 0.1);
+                    bgSongGain.gain.setTargetAtTime(targetGain, audioCtx.currentTime, 0.1);
                     STATE.musicPlaying = true;
                 } else if (STATE.usingMp3) {
                     bgMusicEl.play().then(() => {
@@ -2941,8 +2926,7 @@
         });
 
         /* =====================================================================
-           60FPS HTML5 CANVAS: ~52 FALLING PETALS, 8 FLYING PASTEL BUTTERFLIES,
-           & INTERACTIVE DANDELION / TWILIGHT BLOSSOM WIND PHYSICS
+           60FPS HTML5 CANVAS: FALLING PETALS, PASTEL BUTTERFLIES & WIND PHYSICS
            ===================================================================== */
         const CANDY_COLORS = [
             "#ff9ec7", "#ffc4e1", "#c9a7ff", "#e5d4ff",
@@ -2968,8 +2952,8 @@
 
         let bokehOrbs = [];
         let twinkleStars = [];
-        let ambientPetals = []; // ~52 multi-depth falling pastel petals
-        let butterflies = [];   // 8 gliding pastel butterflies
+        let ambientPetals = [];
+        let butterflies = [];
         let activeParticles = [];
         let sparkles = [];
         let windRibbons = [];
@@ -3001,24 +2985,24 @@
 
         function initAmbientEcosystem() {
             bokehOrbs = [];
-            for (let i = 0; i < 15; i++) {
+            for (let i = 0; i < 10; i++) {
                 bokehOrbs.push({
                     x: Math.random() * STATE.width,
                     y: Math.random() * STATE.height,
-                    r: 20 + Math.random() * 50,
+                    r: 22 + Math.random() * 44,
                     vx: (Math.random() - 0.5) * 0.2,
                     vy: -0.14 - Math.random() * 0.25,
-                    alpha: 0.15 + Math.random() * 0.2,
+                    alpha: 0.14 + Math.random() * 0.16,
                     phase: Math.random() * Math.PI * 2
                 });
             }
 
             twinkleStars = [];
-            for (let i = 0; i < 46; i++) {
+            for (let i = 0; i < 40; i++) {
                 twinkleStars.push({
                     x: Math.random() * STATE.width,
                     y: Math.random() * STATE.height * 0.78,
-                    r: 1.4 + Math.random() * 2.4,
+                    r: 1.4 + Math.random() * 2.3,
                     phase: Math.random() * Math.PI * 2,
                     speed: 0.025 + Math.random() * 0.04,
                     color: i % 3 === 0 ? "#FFE794" : (i % 3 === 1 ? "#FFFFFF" : "#FFD0E8")
@@ -3026,7 +3010,7 @@
             }
 
             ambientPetals = [];
-            for (let i = 0; i < 52; i++) {
+            for (let i = 0; i < 46; i++) {
                 ambientPetals.push(createDriftingPetal(true, i));
             }
 
@@ -3036,7 +3020,7 @@
             }
         }
 
-        function createDriftingPetal(randomY = false, indexSeed = Math.floor(Math.random() * 52)) {
+        function createDriftingPetal(randomY = false, indexSeed = Math.floor(Math.random() * 46)) {
             const depth = indexSeed % 3;
             const depthScale = depth === 0 ? 0.66 : (depth === 1 ? 0.92 : 1.18);
             const shapeRoll = indexSeed % 10;
@@ -3100,7 +3084,7 @@
             const center = getFocalCenter();
             const puffR = Math.max(66, Math.min(Math.min(STATE.width, STATE.height) * 0.2, 114));
 
-            const seedCount = 96;
+            const seedCount = 92;
             for (let i = 0; i < seedCount; i++) {
                 const angle = i * 2.39996 + (Math.random() - 0.5) * 0.16;
                 const norm = Math.sqrt((i + 0.5) / seedCount);
@@ -3125,7 +3109,7 @@
                 });
             }
 
-            for (let i = 0; i < 78; i++) {
+            for (let i = 0; i < 72; i++) {
                 const angle = Math.random() * Math.PI * 2;
                 const dist = puffR * (0.48 + Math.random() * 1.12);
                 activeParticles.push({
@@ -3148,7 +3132,7 @@
                 });
             }
 
-            for (let i = 0; i < 24; i++) {
+            for (let i = 0; i < 22; i++) {
                 const angle = Math.random() * Math.PI * 2;
                 const dist = puffR * (0.2 + Math.random() * 1.05);
                 activeParticles.push({
@@ -3177,7 +3161,7 @@
             const rx = Math.min(STATE.width * 0.4, 175);
             const ry = Math.min(STATE.height * 0.22, 138);
 
-            const total = 155;
+            const total = 145;
             for (let i = 0; i < total; i++) {
                 const angle = Math.random() * Math.PI * 2;
                 const rad = Math.sqrt(Math.random());
@@ -3230,6 +3214,7 @@
             const cx = STATE.width * 0.5;
             const cy = STATE.height * 0.48;
             for (let i = 0; i < count; i++) {
+                if (sparkles.length > 260) break;
                 const a = Math.random() * Math.PI * 2;
                 const spd = 2.2 + Math.random() * 6.5;
                 sparkles.push({
@@ -3248,6 +3233,7 @@
 
         function spawnMiniSparkleBurst(x, y, count = 16) {
             for (let i = 0; i < count; i++) {
+                if (sparkles.length > 260) break;
                 const a = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.35;
                 const spd = 1.4 + Math.random() * 3.2;
                 sparkles.push({
@@ -3264,7 +3250,7 @@
         }
 
         function spawnTrailSparkle(x, y, color = "#FFE794") {
-            if (sparkles.length > 220) return;
+            if (sparkles.length > 180) return;
             sparkles.push({
                 x, y,
                 vx: (Math.random() - 0.5) * 0.85,
@@ -3292,7 +3278,7 @@
         }
 
         /* =====================================================================
-           CANVAS DRAWING HELPERS
+           CANVAS DRAWING HELPERS (OPTIMIZED FOR 60FPS ON iPHONE)
            ===================================================================== */
         function drawMiniFivePetalFlower(x, y, size, rot, flip, color, alpha) {
             ctx.save();
@@ -3455,14 +3441,17 @@
                 if (b.x < -b.r) b.x = w + b.r;
 
                 const pulse = 0.84 + Math.sin(now * 0.0018 + b.phase) * 0.16;
-                const rg = ctx.createRadialGradient(b.x, b.y, 0, b.x, b.y, b.r);
-                rg.addColorStop(0, `rgba(255, 255, 255, ${b.alpha * pulse})`);
-                rg.addColorStop(0.55, `rgba(255, 232, 246, ${b.alpha * 0.4 * pulse})`);
-                rg.addColorStop(1, "rgba(255, 255, 255, 0)");
-                ctx.fillStyle = rg;
+                ctx.save();
+                ctx.globalAlpha = b.alpha * pulse * 0.55;
+                ctx.fillStyle = "#FFF7FC";
+                ctx.beginPath();
+                ctx.arc(b.x, b.y, b.r * 0.72, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.globalAlpha = b.alpha * pulse * 0.25;
                 ctx.beginPath();
                 ctx.arc(b.x, b.y, b.r, 0, Math.PI * 2);
                 ctx.fill();
+                ctx.restore();
             }
 
             const starBoost = (STATE.stage === "stage2-blow" || STATE.stage === "final") ? 1.0 : 0.56;
@@ -3471,7 +3460,6 @@
                 drawFourPointStar(s.x, s.y, s.r * 2.1, s.color, tw);
             }
 
-            // ~52 Falling Multi-Depth Pastel Flower Petals
             for (let i = 0; i < ambientPetals.length; i++) {
                 const p = ambientPetals[i];
                 const sway = Math.sin(now * p.swayFreq + p.swayPhase) * p.swayAmp;
@@ -3495,7 +3483,6 @@
                 }
             }
 
-            // 8 Smoothly Gliding & Flapping Pastel Butterflies
             for (let i = 0; i < butterflies.length; i++) {
                 const b = butterflies[i];
                 b.prevX = b.x;
@@ -3605,6 +3592,7 @@
             ctx.fill();
         }
 
+        // Fast GPU-friendly dandelion seed (avoids 90+ radial gradient allocations/frame)
         function drawDandelionSeed(p) {
             ctx.save();
             ctx.translate(p.x, p.y);
@@ -3627,31 +3615,34 @@
             const tipX = s * 1.4;
             ctx.strokeStyle = p.color;
             ctx.lineWidth = 1.05;
+            ctx.beginPath();
             for (let a = -0.9; a <= 0.9; a += 0.3) {
-                ctx.beginPath();
                 ctx.moveTo(tipX, 0);
                 ctx.lineTo(tipX + Math.cos(a) * s * 0.82, Math.sin(a) * s * 0.82);
-                ctx.stroke();
             }
+            ctx.stroke();
 
-            const g = ctx.createRadialGradient(tipX + s * 0.25, 0, 0.5, tipX + s * 0.25, 0, s * 0.95);
-            g.addColorStop(0, "rgba(255, 255, 255, 0.85)");
-            g.addColorStop(0.6, "rgba(255, 231, 148, 0.28)");
-            g.addColorStop(1, "rgba(255, 196, 225, 0)");
-            ctx.fillStyle = g;
+            ctx.fillStyle = "rgba(255, 238, 186, 0.24)";
             ctx.beginPath();
-            ctx.arc(tipX + s * 0.25, 0, s * 0.95, 0, Math.PI * 2);
+            ctx.arc(tipX + s * 0.25, 0, s * 0.85, 0, Math.PI * 2);
+            ctx.fill();
+
+            ctx.fillStyle = "rgba(255, 255, 255, 0.55)";
+            ctx.beginPath();
+            ctx.arc(tipX + s * 0.25, 0, s * 0.38, 0, Math.PI * 2);
             ctx.fill();
 
             ctx.restore();
         }
 
         /* =====================================================================
-           MAIN 60FPS PHYSICS & RENDER LOOP
+           MAIN 60FPS PHYSICS & RENDER LOOP (NEVER FREEZES)
            ===================================================================== */
         let lastTime = performance.now();
 
         function animate(now) {
+            requestAnimationFrame(animate);
+
             const dt = Math.min((now - lastTime) / 16.67, 2.5);
             lastTime = now;
             STATE.time = now;
@@ -3690,7 +3681,7 @@
                 }
             }
 
-            // 3. Draw Bokeh, Stars, ~52 Falling Petals & 8 Gliding Pastel Butterflies
+            // 3. Draw Bokeh, Stars, Falling Petals & Gliding Pastel Butterflies
             updateAndDrawAmbientEcosystem(dt, now);
 
             // 4. Stem Spring Physics & Stage Center Backdrop
@@ -3767,7 +3758,7 @@
                     p.rot += p.rotSpeed * (1 + STATE.windStrength * 1.5) * dt;
                     p.flip += p.flipSpeed * dt;
 
-                    if (Math.random() < 0.07) {
+                    if (Math.random() < 0.06) {
                         spawnTrailSparkle(p.x, p.y, Math.random() > 0.5 ? "#FFE794" : "#FFC4E1");
                     }
 
@@ -3850,8 +3841,6 @@
             } else if (STATE.stage === "stage2-blow" && STATE.progress >= 100) {
                 completeStage2Wish();
             }
-
-            requestAnimationFrame(animate);
         }
 
         function updateBloomingArcUI() {
@@ -3909,7 +3898,14 @@
            STAGE TRANSITION FLOW
            ===================================================================== */
         async function openOurGarden() {
-            await initAudioAndMic();
+            if (STATE.isOpening) return;
+            STATE.isOpening = true;
+
+            try {
+                await initAudioAndMic();
+            } finally {
+                STATE.isOpening = false;
+            }
 
             startScreen.classList.remove("active");
             topHud.style.opacity = "1";
@@ -3931,6 +3927,7 @@
             STATE.isHoldingBlow = false;
             holdBlowBtn.classList.remove("is-pressing");
 
+            setSongVolumeLevel(BG_SONG_GAIN_FULL);
             scatterRemainingParticles();
             playMagicRevealSound(false);
             spawnConfettiBurst(85);
@@ -3958,6 +3955,11 @@
             STATE.buttonWind = 0;
             STATE.swipeWind = 0;
             resetWishArcUI();
+
+            if (STATE.micActive) {
+                setSongVolumeLevel(BG_SONG_GAIN_BLOW);
+                STATE.calibrationFrames = 0;
+            }
 
             stagePillLabel.textContent = "Wish 2 of 2 💕";
             blowPromptTitle.textContent = "One More Secret Wish 💌";
@@ -4020,7 +4022,6 @@
             STATE.swipeWind = 0;
             resetWishArcUI();
 
-            // Mic was released for max speaker volume — replay uses hold / swipe gusts
             if (!STATE.micActive) {
                 micStatusDot.className = "w-2.5 h-2.5 rounded-full bg-pink-400";
                 windStatusText.textContent = "Hold the cloud button or swipe ✨";
@@ -4038,7 +4039,7 @@
         }
 
         /* =====================================================================
-           EVENT LISTENERS (Buttons, Envelope Tap, Hold-to-Blow & Canvas Swipes)
+           EVENT LISTENERS
            ===================================================================== */
         startMagicBtn.addEventListener("click", openOurGarden);
         nextWishBtn.addEventListener("click", startSecondWish);
@@ -4056,7 +4057,7 @@
             e.preventDefault();
             STATE.isHoldingBlow = true;
             holdBlowBtn.classList.add("is-pressing");
-            if (audioCtx && audioCtx.state === "suspended") audioCtx.resume();
+            if (audioCtx && audioCtx.state !== "running") audioCtx.resume().catch(() => {});
         }
         function onHoldEnd(e) {
             if (e) e.preventDefault();
@@ -4069,7 +4070,6 @@
         window.addEventListener("pointercancel", onHoldEnd);
         holdBlowBtn.addEventListener("contextmenu", (e) => e.preventDefault());
 
-        // Gentle Finger/Mouse Swipe Gusts across Canvas
         let lastSwipe = null;
         function processSwipe(x, y) {
             if (STATE.stage !== "stage1-blow" && STATE.stage !== "stage2-blow") return;
