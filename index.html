@@ -2470,7 +2470,8 @@
                     audioCtx = new AudioContextClass();
                 }
                 // iOS Safari: force full-volume "playback" routing + unlock on first user gesture
-                setAudioSessionPlayback();
+                // iOS Safari: allow BOTH microphone + loud speaker playback during blowing stages
+                setAudioSessionPlayAndRecord();
                 setupMasterOutput();
                 unlockIOSAudio();
                 if (audioCtx && audioCtx.state === "suspended") {
@@ -2524,9 +2525,9 @@
         }
 
         /* ---------- iOS / MASTER OUTPUT HELPERS ---------- */
-        function setAudioSessionPlayback() {
+        function setAudioSessionPlayAndRecord() {
             try {
-                if (navigator.audioSession) navigator.audioSession.type = "playback";
+                if (navigator.audioSession) navigator.audioSession.type = "play-and-record";
             } catch (_) {}
         }
 
